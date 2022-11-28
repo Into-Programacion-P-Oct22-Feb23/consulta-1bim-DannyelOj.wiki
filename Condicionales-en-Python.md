@@ -16,8 +16,11 @@ La sentencia if nos hace comparar entre dos datos la misma que nos permite ejecu
 
 numero = 0
 if numero > 0:
+
      print("El numero es positivo")
+
 else
+
      print("El numero es negativo")
 
 ***

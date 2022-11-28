@@ -27,13 +27,13 @@ else
 # elif
 La sentencia elif sirve como una union de varias condiciones, si la condicion no fuera ni verdadera ni falsa se usa la sentencia elif, es decir un if anidado para un mejor entendimiento se muestra un ejemplo
 
-numero = 0
-if numero > 0:
-     print("El numero es positivo")
-elif numero==0:
-     print("El numero es 0)
-else
-     print("El numero es negativo")
+`numero = 0`
+`if numero > 0:`
+     `print("El numero es positivo")`
+`elif numero==0:`
+     `print("El numero es 0)`
+`else`
+     `print("El numero es negativo")`
 
 
 
